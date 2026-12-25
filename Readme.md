@@ -15,12 +15,12 @@ Repositori eksperimen Proyek Akhir Mata Kuliah Sistem Paralel (Berbasis Python) 
 
 **Mesin Lokal (CPU):**
 - OS: `Windows-11-10.0.26300-SP0`
-- CPU: `Intel64 Family 6 Model 183 Stepping 1, GenuineIntel` *(tambahkan nama komersial lengkap dari PowerShell)*
+- CPU: `Intel64 Family 6 Model 183 Stepping 1, GenuineIntel, 13th Gen Intel(R) Core(TM) 17-13650HX` 
 - Core fisik / logis: `14` fisik / `20` logis
 - RAM: `27.7 GB`
 - Python: `3.13.14` (`gil_aktif: true`, build standar)
 - Pustaka utama: `numpy 2.5.5`, `scipy 1.18.1`, `numba 0.68.1`, `pandas 3.1.2`, `psutil 7.2.2`, `threadpoolctl 3.8.0`, `matplotlib 3.11.2`
-- Mode daya & charger saat benchmark: *(isi setelah run, mis. Best Performance, charger terpasang, tidak ada thermal throttling)*
+- Mode daya & charger saat benchmark: `balanced dengan charger terpasang`
 
 **Mesin Cloud (GPU — Google Colab T4):**
 - GPU name : Tesla T4
