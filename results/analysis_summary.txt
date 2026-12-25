@@ -1,0 +1,39 @@
+=== RINGKASAN ANALISIS OTOMATIS TOPIK A ===
+
+[FFT] Titik Break-Even (log-log vs CPU paralel p terbaik):
+  - GPU dgn transfer: GPU sudah lebih cepat sejak N terkecil (10,000 sampel).
+  - GPU tanpa transfer: GPU sudah lebih cepat sejak N terkecil (10,000 sampel).
+
+[CORR] Titik Break-Even (log-log vs CPU paralel p terbaik):
+  - GPU dgn transfer: GPU sudah lebih cepat sejak N terkecil (10,000 sampel).
+  - GPU tanpa transfer: GPU sudah lebih cepat sejak N terkecil (10,000 sampel).
+
+[KARP-FLATT CPU (Absolut & Relatif, N=1e6 dan 1e7)]:
+  - fft N=1,000,000 p=2: S_abs=7.528 E_abs=3.764 e_abs=-0.7343 | S_rel=0.892 E_rel=0.446 e_rel=1.2413
+  - fft N=1,000,000 p=4: S_abs=7.477 E_abs=1.869 e_abs=-0.1550 | S_rel=0.886 E_rel=0.222 e_rel=1.1711
+  - fft N=1,000,000 p=8: S_abs=8.630 E_abs=1.079 e_abs=-0.0104 | S_rel=1.023 E_rel=0.128 e_rel=0.9744
+  - fft N=10,000,000 p=2: S_abs=2.672 E_abs=1.336 e_abs=-0.2516 | S_rel=1.040 E_rel=0.520 e_rel=0.9231
+  - fft N=10,000,000 p=4: S_abs=2.810 E_abs=0.702 e_abs=0.1412 | S_rel=1.093 E_rel=0.273 e_rel=0.8861
+  - fft N=10,000,000 p=8: S_abs=2.657 E_abs=0.332 e_abs=0.2872 | S_rel=1.034 E_rel=0.129 e_rel=0.9623
+  - corr N=1,000,000 p=2: S_abs=0.404 E_abs=0.202 e_abs=3.9514 | S_rel=1.929 E_rel=0.965 e_rel=0.0368
+  - corr N=1,000,000 p=4: S_abs=0.773 E_abs=0.193 e_abs=1.3925 | S_rel=3.689 E_rel=0.922 e_rel=0.0280
+  - corr N=1,000,000 p=8: S_abs=0.928 E_abs=0.116 e_abs=1.0887 | S_rel=4.432 E_rel=0.554 e_rel=0.1150
+  - corr N=10,000,000 p=2: S_abs=0.395 E_abs=0.198 e_abs=4.0583 | S_rel=1.937 E_rel=0.969 e_rel=0.0325
+  - corr N=10,000,000 p=4: S_abs=0.738 E_abs=0.185 e_abs=1.4725 | S_rel=3.617 E_rel=0.904 e_rel=0.0353
+  - corr N=10,000,000 p=8: S_abs=1.076 E_abs=0.135 e_abs=0.9189 | S_rel=5.273 E_rel=0.659 e_rel=0.0739
+
+[RINCIAN WAKTU GPU COLAB T4 (H2D / Kernel / D2H & Cold-Start)]:
+  - fft N=10,000: H2D=22.3% | Kernel=46.8% | D2H=30.9%
+  - fft N=100,000: H2D=37.4% | Kernel=15.9% | D2H=46.6%
+  - fft N=1,000,000: H2D=41.1% | Kernel=8.3% | D2H=50.6%
+  - fft N=10,000,000: H2D=44.3% | Kernel=6.8% | D2H=48.9%
+  - corr N=10,000: H2D=27.7% | Kernel=36.9% | D2H=35.4%
+  - corr N=100,000: H2D=31.6% | Kernel=30.6% | D2H=37.8%
+  - corr N=1,000,000: H2D=29.5% | Kernel=34.5% | D2H=36.0%
+  - corr N=10,000,000: H2D=34.4% | Kernel=29.3% | D2H=36.3%
+
+[COLD-START JIT NUMBA (CPU lokal)]:
+  - p=1 (N=10,000): 1608.66 ms
+  - p=2 (N=10,000): 857.72 ms
+  - p=4 (N=10,000): 1380.76 ms
+  - p=8 (N=10,000): 1173.09 ms

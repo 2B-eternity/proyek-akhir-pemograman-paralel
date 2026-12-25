@@ -1,0 +1,5 @@
+# Data tidak di-commit. Hanya manifest yang boleh masuk repositori.
+*
+!*/
+!.gitignore
+!**/dataset_manifest.json

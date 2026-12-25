@@ -1,0 +1,9 @@
+op,metric,n_samples,value_ms,note
+fft,median_time_ms,10000,0.19961600000000002,seq=4.0069ms | cpu_best(p=2)=0.8325ms | gpu_ker=0.0937ms | gpu_tot=0.1996ms
+fft,median_time_ms,100000,0.669408,seq=7.2898ms | cpu_best(p=4)=1.2100ms | gpu_ker=0.1075ms | gpu_tot=0.6694ms
+fft,median_time_ms,1000000,4.026464000000001,seq=91.9966ms | cpu_best(p=8)=10.6603ms | gpu_ker=0.3316ms | gpu_tot=4.0265ms
+fft,median_time_ms,10000000,39.608097,seq=377.8727ms | cpu_best(p=4)=134.4919ms | gpu_ker=2.7069ms | gpu_tot=39.6081ms
+corr,median_time_ms,10000,0.20256000000000002,seq=0.9935ms | cpu_best(p=4)=1.1871ms | gpu_ker=0.0739ms | gpu_tot=0.2026ms
+corr,median_time_ms,100000,0.8445440000000001,seq=2.7068ms | cpu_best(p=4)=3.6894ms | gpu_ker=0.2572ms | gpu_tot=0.8445ms
+corr,median_time_ms,1000000,5.652159999999999,seq=20.1757ms | cpu_best(p=8)=21.7420ms | gpu_ker=1.9388ms | gpu_tot=5.6522ms
+corr,median_time_ms,10000000,50.260895,seq=191.8816ms | cpu_best(p=8)=178.2694ms | gpu_ker=14.7288ms | gpu_tot=50.2609ms

@@ -1,0 +1,40 @@
+{
+  "schema": 2,
+  "topik": "A",
+  "judul": "Akselerasi Pemrosesan Sinyal RF Hibrida CPU vs GPU",
+  "dibuat_utc": "2026-12-25T03:43:26Z",
+  "script_version": "2.0.0",
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pustaka": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "seed": 2026,
+  "sumber": [
+    "Generator sintetis download_verified_datasets.py v2.0.0, seed 2026"
+  ],
+  "sitasi": [],
+  "catatan": [
+    "Data sintetis tidak boleh disitasi sebagai RadioML. Tulis di paper: 'sinyal I/Q sintetis (QPSK, AWGN)'.",
+    "Frame RadioML asli adalah potongan pendek berbeda modulasi/SNR; bila dirangkai, sebut 'rangkaian untuk keperluan benchmark'.",
+    "Jangan membuka file pickle dari mirror sebelum SHA-256 cocok dengan manifest (pickle bisa menjalankan kode)."
+  ],
+  "files": {
+    "frames_sintetis_N2x128.npz": {
+      "sha256": "f681e0f114048c7ce7f54181e044600c8b924b5a8f8e9e012e8a68f9720f82fc",
+      "bytes": 15690732,
+      "jenis": "sintetis",
+      "distribusi": "umum",
+      "keterangan": "Frame I/Q (N,2,128) float32: 5 modulasi linear, pulsa persegi 8 sps, CFO & fase acak, AWGN. Kunci: X, mod, snr. Format terinspirasi RadioML, BUKAN data RadioML."
+    },
+    "iq_stream_10M_complex64.npy": {
+      "sha256": "18691b6116bf9d87cd36403500097f6954828e0b1fa131f855d5ce2f97f01db7",
+      "bytes": 80000128,
+      "jenis": "sintetis",
+      "distribusi": "umum",
+      "keterangan": "Aliran I/Q kontinu QPSK, 8 sps, SNR 10 dB, complex64. Untuk benchmark ukuran 10^4..10^7: ambil potongan awal stream[:N]."
+    }
+  },
+  "external_files": {}
+}

@@ -1,0 +1,12 @@
+{
+  "gpu_name": "Tesla T4",
+  "compute_capability": "7.5",
+  "vram_gb": 14.56,
+  "cuda_runtime": 13000,
+  "cupy_version": "14.0.1",
+  "numpy_version": "2.4.6",
+  "python_version": "3.13.18",
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "vcpu_count": 2,
+  "host_memory_mode": "pageable (np.ndarray standar)"
+}

@@ -1,0 +1,9 @@
+op,approach,n_samples,rel_err,threshold,status
+fft,cupy_fft,10000,1.957416e-07,1.0e-04,LOLOS
+fft,cupy_fft,100000,2.475612e-07,1.0e-04,LOLOS
+fft,cupy_fft,1000000,2.930338e-07,1.0e-04,LOLOS
+fft,cupy_fft,10000000,2.945576e-07,1.0e-04,LOLOS
+corr,cupy_corr,10000,2.902629e-07,1.0e-04,LOLOS
+corr,cupy_corr,100000,2.922295e-07,1.0e-04,LOLOS
+corr,cupy_corr,1000000,2.933409e-07,1.0e-04,LOLOS
+corr,cupy_corr,10000000,2.937430e-07,1.0e-04,LOLOS
