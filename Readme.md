@@ -23,7 +23,15 @@ Repositori eksperimen Proyek Akhir Mata Kuliah Sistem Paralel (Berbasis Python) 
 - Mode daya & charger saat benchmark: *(isi setelah run, mis. Best Performance, charger terpasang, tidak ada thermal throttling)*
 
 **Mesin Cloud (GPU — Google Colab T4):**
-- Salin detail lengkap dari `results/gpu_env.json` setelah menjalankan `bench/gpu_colab_t4.ipynb` (nama GPU, compute capability, VRAM, CUDA runtime, versi CuPy/NumPy/Python, OS, jumlah vCPU).
+- GPU name : Tesla T4
+- compute capability: 7.5
+- vram: 14.56 gb
+- cuda runtime : 13000
+- cupy version : 14.0.1
+- numpy_version": 2.4.6
+- python_version": 3.13.18
+- os : Linux-6.6.159+-x86_64-with-glibc2.39
+- vcpu_count: 2
 
 ## Dataset & Verifikasi
 
